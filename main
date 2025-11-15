@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcomTeach – Learn Ecommerce the Right Way</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Navigation -->
+<header class="navbar">
+    <div class="logo">EcomTeach</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="learning-paths.html">Learning Paths</a>
+        <a href="resources.html">Tools</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="cta-nav">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Learn Ecommerce the Smart Way</h1>
+        <p>Step-by-step guidance, tools, and strategies created by a young entrepreneur helping others grow their online business.</p>
+        <a href="learning-paths.html" class="cta-btn">Start Learning</a>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <h2>What You’ll Learn</h2>
+    <div class="feature-grid">
+        <div class="feature">
+            <h3>Beginner Roadmap</h3>
+            <p>Everything you need to launch your first ecommerce store from scratch.</p>
+        </div>
+        <div class="feature">
+            <h3>Winning Products</h3>
+            <p>Learn how to find trending, high-demand products using real tools.</p>
+        </div>
+        <div class="feature">
+            <h3>Ads & Marketing</h3>
+            <p>Step-by-step ad strategies used by successful online stores.</p>
+        </div>
+        <div class="feature">
+            <h3>Scaling Your Store</h3>
+            <p>Advanced systems to automate, grow, and increase revenue.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <h2>Ready to Start Your Journey?</h2>
+    <a href="learning-paths.html" class="cta-btn large">View Learning Paths</a>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2025 EcomTeach — All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
